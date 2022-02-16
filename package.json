@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "nodemon src/index.js",
+    "start": "node init && node src/index.js",
+    "dev": "node init && nodemon src/index.js",
     "seed-users": "node src/seeders/userSeeder.js",
     "seed-posts": "node src/seeders/postSeeder.js",
     "seed-likes": "node src/seeders/likeSeeder.js"
